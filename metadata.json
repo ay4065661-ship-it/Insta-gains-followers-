@@ -1,0 +1,6 @@
+{
+  "name": "Followers Booster",
+  "description": "Fast social follower packages with direct UPI mobile payment (9006825709), instant Pay Now links, UTR submission, and payment verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
